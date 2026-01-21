@@ -1,0 +1,32 @@
+{
+  "match_mode": "used_rows(id+seq \u2192 gt.row_index)",
+  "rows_joined": 34,
+  "stone": {
+    "confusion_matrix": {
+      "tp": 19,
+      "tn": 0,
+      "fp": 15,
+      "fn": 0
+    },
+    "accuracy": 0.5588235294117647,
+    "precision": 0.5588235294117647,
+    "recall": 1.0,
+    "f1": 0.7169811320754718,
+    "total": 34
+  },
+  "sizeY": {
+    "mse": 181.10526315789474,
+    "rmse": 13.457535552912159,
+    "mae": 8.052631578947368,
+    "bias": -3.736842105263158,
+    "n": 19
+  },
+  "hydro": {
+    "accuracy": 0.7142857142857143,
+    "n_scored": 14
+  },
+  "location_lenient_side": {
+    "accuracy": 0.8235294117647058,
+    "n_scored": 34
+  }
+}

@@ -1,0 +1,23 @@
+# Use PyTorch’s CUDA 12.6 index for the GPU builds
+--extra-index-url https://download.pytorch.org/whl/cu126
+
+# PyTorch & torchvision (CUDA 12.6)
+torch==2.7.1+cu126
+torchvision==0.16.2+cu126
+
+# Hugging Face + PEFT
+transformers==4.53.1
+peft==0.16.0
+accelerate==0.26.1
+
+# Fix missing metadata
+importlib_metadata>=4.0
+
+# Core utilities
+numpy==2.0.2
+Pillow==10.4.0
+datasets>=2.0.0
+
+# LLaVA for MultimodalDataset & collator
+git+https://github.com/haotian-liu/LLaVA.git@main#egg=llava
+

@@ -1,0 +1,33 @@
+{
+  "stone": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 0,
+    "fn": 0,
+    "total": 0,
+    "accuracy": NaN,
+    "precision": NaN,
+    "recall": NaN,
+    "f1": NaN
+  },
+  "hydro": {
+    "tp": 0,
+    "tn": 0,
+    "fp": 0,
+    "fn": 0,
+    "total": 0,
+    "accuracy": NaN,
+    "precision": NaN,
+    "recall": NaN,
+    "f1": NaN
+  },
+  "loc_acc": NaN,
+  "size": {
+    "n": 19,
+    "rmse": 13.701709459234024,
+    "mae": 8.263157894736842,
+    "bias": -4.368421052631579,
+    "r2": -0.12782067496505345,
+    "within_tol_rate": 0.17647058823529413
+  }
+}

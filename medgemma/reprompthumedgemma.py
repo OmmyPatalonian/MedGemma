@@ -1,0 +1,152 @@
+import os
+import numpy as np
+import pandas as pd
+from PIL import Image
+import SimpleITK as sitk
+import torch
+from transformers import AutoProcessor, AutoModelForImageTextToText
+from google.cloud import bigquery
+
+# --- Setup ---
+MODEL_DIR = "/home/loganj2/arcus/project/src/medgemma/medgemma-4b-it-local"
+JPEG_DIR = "jpg"
+os.makedirs(JPEG_DIR, exist_ok=True)
+
+device = "cuda" if torch.cuda.is_available() else "cpu"
+MAX_TOKENS = 150
+print("Using device:", device)
+
+# --- Load model from local disk ---
+model = AutoModelForImageTextToText.from_pretrained(
+    pretrained_model_name_or_path=MODEL_DIR,
+    torch_dtype=torch.float32,
+    device_map=None,
+    local_files_only=True,
+    low_cpu_mem_usage=True
+).to(device)
+
+processor = AutoProcessor.from_pretrained(
+    pretrained_model_name_or_path=MODEL_DIR,
+    local_files_only=True
+)
+
+# --- Prompt builder (match Code 2) ---
+def create_prompt(img):
+    return [
+        {
+            "role": "system",
+            "content": [
+                {
+                    "type": "text",
+                    "text": (
+                        "You are a radiologist writing a concise CT abdomen report. "
+                        "Bright/hyperattenuating foci in the kidneys usually represent stones or calcifications. "
+                        "Use radiology terminology and include stone details when present."
+                    )
+                }
+            ]
+        },
+        {
+            "role": "user",
+            "content": [
+                {
+                    "type": "text",
+                    "text": (
+                        "Analyze this CT scan and return your report in exactly this layout:\n\n"
+                        "Findings:\n"
+                        "[Briefly describe relevant renal and adjacent structures.]\n\n"
+                        "Stone Location:\n"
+                        "[upper pole / mid pole / lower pole / collecting system / ureter / None]\n\n"
+                        "Measurement:\n"
+                        "[largest dimension in mm (e.g., 6 mm) or N/A]\n\n"
+                        "Impression:\n"
+                        "[One-sentence clinical interpretation and next-step recommendation.]"
+                    )
+                },
+                {"type": "image", "image": img},
+            ]
+        }
+    ]
+
+# --- Run MedGemma ---
+def run_medgemma(img_path, label):
+    img = Image.open(img_path).convert("RGB")
+    messages = create_prompt(img)
+    inputs = processor.apply_chat_template(
+        messages,
+        add_generation_prompt=True,
+        tokenize=True,
+        return_dict=True,
+        return_tensors="pt"
+    ).to(device)
+
+    input_len = inputs["input_ids"].shape[-1]
+
+    with torch.inference_mode():
+        output = model.generate(
+            **inputs,
+            max_new_tokens=MAX_TOKENS,
+            do_sample=False,
+            pad_token_id=processor.tokenizer.eos_token_id
+        )
+        result_ids = output[0][input_len:]
+
+    decoded = processor.decode(result_ids, skip_special_tokens=True)
+    print(f"\n--- MedGemma Output ({label}) ---\n{decoded.strip()}\n{'-' * 40}")
+
+# --- Load metadata ---
+client = bigquery.Client(project='scit507-kidney-e2446809')
+query = """SELECT * FROM lab.new_stone_measurement"""
+resultsdf = client.query(query).result().to_dataframe()
+resultsdf['study_id_prefix'] = resultsdf['study_id'].str.split('_').str[0]
+resultsdf = resultsdf[~resultsdf['centroid'].isin(['0', 'No Stone Detected'])]
+resultsdf['z axis'] = resultsdf['centroid'].apply(lambda x: round(float(str(x).split(',')[-1])))
+
+directory_path = "/mnt/arcus/lab/project/src/updatedsept/data_for_testing_stash"
+gz_files = [f for f in os.listdir(directory_path) if f.endswith('.gz')]
+df = pd.DataFrame({'file': gz_files})
+df['filepath'] = df['file'].apply(lambda x: os.path.join(directory_path, x))
+df = df[~df['file'].str.contains(r'kidney|smart', case=False, na=False)].copy()
+df['study_id'] = df['file'].str.replace('.nii.gz', '', regex=False)
+
+merged_df = pd.merge(resultsdf, df, on='study_id')
+merged_df1 = merged_df[(merged_df['study_id'] == '101-0004_Pre') & (merged_df['number_of_voxels'] == 154)].copy()
+
+# --- Process single row ---
+for idx, row in merged_df1.iterrows():
+    print(f"\nProcessing {row['study_id']}...")
+
+    image = sitk.ReadImage(row['filepath'])
+    array = sitk.GetArrayFromImage(image)
+    coords = [float(c.strip()) for c in row['centroid'].split(',')]
+    index = image.TransformPhysicalPointToIndex(tuple(coords))
+    z_index = index[2]
+
+    if not (0 <= z_index < array.shape[0]):
+        print(f"Invalid Z index: {z_index}")
+        continue
+
+    slice_2d = array[z_index, :, :]
+
+    # --- Save three JPEGs ---
+    raw_uint8 = np.clip(slice_2d, 0, 255).astype(np.uint8)
+    raw_path = os.path.join(JPEG_DIR, f"{row['study_id']}_raw.jpg")
+    Image.fromarray(raw_uint8).convert("L").save(raw_path)
+    Image.open(raw_path).close()  # Ensure flushed
+
+    minmax_norm = ((slice_2d - slice_2d.min()) / (slice_2d.ptp() + 1e-8) * 255).astype(np.uint8)
+    minmax_path = os.path.join(JPEG_DIR, f"{row['study_id']}_minmax.jpg")
+    Image.fromarray(minmax_norm).convert("L").save(minmax_path)
+    Image.open(minmax_path).close()
+
+    fullrange = (255 * (slice_2d - np.min(slice_2d)) / (np.ptp(slice_2d) + 1e-8)).astype(np.uint8)
+    fullrange_path = os.path.join(JPEG_DIR, f"{row['study_id']}_fullrange.jpg")
+    Image.fromarray(fullrange).convert("L").save(fullrange_path)
+    Image.open(fullrange_path).close()
+
+    # --- Run each image through MedGemma ---
+    run_medgemma(raw_path, "Raw uint8 (clipped)")
+    run_medgemma(minmax_path, "Min-max Normalized")
+    run_medgemma(fullrange_path, "Full Image Range Normalized")
+
+    break  # Remove this to run more rows

@@ -1,0 +1,56 @@
+{
+  "stone": {
+    "n": 0,
+    "tp": 0,
+    "tn": 0,
+    "fp": 0,
+    "fn": 0,
+    "accuracy": NaN,
+    "precision": NaN,
+    "recall": NaN,
+    "f1": NaN,
+    "matrix": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "hydro": {
+    "n": 0,
+    "correct": 0,
+    "accuracy": NaN
+  },
+  "location": {
+    "n": 0,
+    "correct": 0,
+    "accuracy": NaN
+  },
+  "size_y": {
+    "n": 19,
+    "mse": 187.73684210526315,
+    "rmse": 13.701709459234024,
+    "mae": 8.263157894736842,
+    "bias": -4.368421052631579
+  },
+  "gt_present_counts": {
+    "gt_stone": 0,
+    "gt_hydro": 0,
+    "gt_loc": 0,
+    "gt_size_y": 19
+  },
+  "rows_pred": 34,
+  "unique_gt_ids": 17,
+  "matched_preds": 34,
+  "join_info": {
+    "pred_id_col_raw": "id",
+    "pred_id_col_norm": "id",
+    "gt_id_col": "study_id"
+  },
+  "unmatched_pred_ids_sample": [],
+  "aggregated": false
+}

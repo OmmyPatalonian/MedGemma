@@ -1,0 +1,34 @@
+{
+  "stone": {
+    "n": 0,
+    "tp": 0,
+    "tn": 0,
+    "fp": 0,
+    "fn": 0,
+    "accuracy": NaN
+  },
+  "hydro": {
+    "n": 0,
+    "correct": 0,
+    "accuracy": NaN
+  },
+  "location": {
+    "n": 0,
+    "correct": 0,
+    "accuracy": NaN
+  },
+  "size_y": {
+    "n": 34,
+    "mse": NaN,
+    "rmse": NaN,
+    "mae": NaN,
+    "bias": NaN
+  },
+  "missing_gt": {
+    "gt_stone": 34,
+    "gt_hydro": 34,
+    "gt_loc": 34,
+    "gt_size_y": 15
+  },
+  "rows": 34
+}

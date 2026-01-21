@@ -1,0 +1,43 @@
+# Python/Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+
+# Logs / outputs
+*.log
+*.out
+*.err
+outputs/
+runs/
+viz_out/
+
+# Big generated viz folders you probably don't want
+final*_viz/
+poster_viz/
+figs_compare/
+nostone_single_slices_png/
+
+# Binary/model artifacts (do NOT push)
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.index.json
+*.npy
+*.nii
+*.nii.gz
+*.dcm
+
+# Embedded repos (avoid nested git repos)
+medgemma/LLaVA/
+medgemma/externals/LLaVA/

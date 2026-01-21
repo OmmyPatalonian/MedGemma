@@ -1,0 +1,171 @@
+id,pred_stone,pred_loc,pred_size_y,pred_hydro,pred_text,pred_side,_seq,row_index,_gt_row_index,unnamed: 0,study_id_prefix,unnamed: 2,report_exists,centroid,equiv_ellipsoid_mm,laterality,study_id,measure,measure.1,measure.2,stone_detected_field,location,associated_conditions,groundtruth,split,gt_stone,gt_size_y,gt_side,gt_hydro,_gt_centroid_tuple,size_err
+Medgemma14108940,True,left kidney,10,False,"Stone detected: Yes
+Stone location: Left Kidney
+SizeY (mm): 10
+Hydronephrosis: no
+",left,0,30,30,,Medgemma14108940,,x,"19.772028283227847, -61.730889042721515, 916.123417721519","2.5665903609786644, 2.787825330350325, 6.411547909823035",left,Medgemma14108940,6.0,6.0,6.0,"Stone detected: Yes, ",the superior pole,no,"Stone detected: Yes ? Location: the superior pole ? Size: 3, 3, 6 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): no",test,True,6.0,left,False,"(19.772028283227847, -61.730889042721515, 916.123417721519)",4.0
+Medgemma4875752,True,left kidney,7,False,"Stone detected: Yes
+Stone location: Left kidney
+SizeY (mm): 7
+Hydronephrosis: no
+",left,0,16,16,,Medgemma4875752,,,"371, 175, 105",,left,Medgemma4875752,,,,No,,,Stone detected: no,test,False,,left,,"(371.0, 175.0, 105.0)",
+Medgemma15285130,True,right kidney,7,False,"Stone detected: Yes
+Stone location: Right Kidney
+SizeY (mm): 7
+Hydronephrosis: no
+",right,0,9,9,,Medgemma15285130,,,"50.40142789111291, 163.55081206242323, -137.22554111288827","5.520740337496993, 6.252402074866755, 6.726080440002313",left,Medgemma15285130,7.0,7.0,7.0,"Stone detected: Yes, ",,no,"Stone detected: Yes ? Location: none ? Size: 6, 6, 7 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): no",test,True,7.0,left,False,"(50.40142789111291, 163.55081206242323, -137.22554111288827)",0.0
+Medgemma8103958,False,,0,False,"Stone detected: No
+Stone location: none
+SizeY (mm): 0
+Hydronephrosis: no
+",,0,20,20,,Medgemma8103958,,,"355, 194, 204",,left,Medgemma8103958,,,,No,,,Stone detected: no,test,False,,left,,"(355.0, 194.0, 204.0)",
+Medgemma15285130,True,right kidney,7,False,"Stone detected: Yes
+Stone location: Right Kidney
+SizeY (mm): 7
+Hydronephrosis: no
+",right,1,15,15,,Medgemma15285130,,,"-58.412015737722754, 163.56334380562538, -113.64781387992528","3.917250428529853, 4.438121090402669, 4.944099775979224",right,Medgemma15285130,5.0,5.0,5.0,"Stone detected: Yes, ",,no,"Stone detected: Yes ? Location: none ? Size: 4, 4, 5 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): no",test,True,5.0,right,False,"(-58.412015737722754, 163.56334380562538, -113.64781387992528)",2.0
+Medgemma4256157,False,,0,False,"Stone detected: No
+Stone location: none
+SizeY (mm): 0
+Hydronephrosis: no
+",,0,19,19,,Medgemma4256157,,,"335, 156, 50",,left,Medgemma4256157,,,,No,,,Stone detected: no,test,False,,left,,"(335.0, 156.0, 50.0)",
+Medgemma10965387,True,left kidney,7,False,"Stone detected: Yes
+Stone location: Left kidney
+SizeY (mm): 7
+Hydronephrosis: no
+",left,0,0,0,,Medgemma10965387,,,"285, 47, 1214",,left,Medgemma10965387,,,,No,,,Stone detected: no,test,False,,left,,"(285.0, 47.0, 1214.0)",
+Medgemma15285130,True,left kidney,10,False,"Stone detected: Yes
+Stone location: Left kidney
+SizeY (mm): 10
+Hydronephrosis: no
+",left,2,3,3,,Medgemma15285130,,,"54.69021135623002, 183.78225095820252, -106.12480531121693","4.3509712593928995, 4.965865162310977, 5.924058151731517",left,Medgemma15285130,6.0,6.0,6.0,"Stone detected: Yes, ",,no,"Stone detected: Yes ? Location: none ? Size: 4, 5, 6 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): no",test,True,6.0,left,False,"(54.69021135623002, 183.78225095820252, -106.12480531121693)",4.0
+Medgemma15227674,True,left kidney,7,False,"Stone detected: Yes
+Stone location: Left Kidney
+SizeY (mm): 7
+Hydronephrosis: no
+",left,0,5,5,,Medgemma15227674,,,"350, 161, 283",,left,Medgemma15227674,,,,No,,,Stone detected: no,test,False,,left,,"(350.0, 161.0, 283.0)",
+Medgemma10965387,False,,0,False,"Stone detected: No
+Stone location: none
+SizeY (mm): 0
+Hydronephrosis: no
+",,1,17,17,,Medgemma10965387,,x,"51.15099181175232, 145.993828125, -146.44506341457367","2.3290699529450496, 3.377178544488494, 4.538188077926226",left,Medgemma10965387,5.0,5.0,5.0,"Stone detected: Yes, ",,no,"Stone detected: Yes ? Location: none ? Size: 2, 3, 5 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): no",test,True,5.0,left,False,"(51.15099181175232, 145.993828125, -146.44506341457367)",-5.0
+Medgemma9033407,True,left kidney,7,False,"Stone detected: Yes
+Stone location: Left kidney
+SizeY (mm): 7
+Hydronephrosis: no
+",left,0,23,23,,Medgemma9033407,,,"148, 235, 386",,left,Medgemma9033407,,,,No,,,Stone detected: no,test,False,,left,,"(148.0, 235.0, 386.0)",
+Medgemma9936330,True,left kidney,7,False,"Stone detected: Yes
+Stone location: Left Kidney
+SizeY (mm): 7
+Hydronephrosis: no
+",left,0,24,24,,Medgemma9936330,,,"-34.5565282858224, -176.2124314139758, 1095.0141271442988","4.128543108639578, 10.85376083324725, 13.460875393221777",right,Medgemma9936330,13.0,13.0,13.0,"Stone detected: Yes, ",,unknown,"Stone detected: Yes ? Location: none ? Size: 4, 11, 13 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): unknown",test,True,13.0,right,,"(-34.5565282858224, -176.2124314139758, 1095.0141271442988)",-6.0
+Medgemma15285130,True,left kidney,10,False,"Stone detected: Yes
+Stone location: Left Kidney
+SizeY (mm): 10
+Hydronephrosis: no
+",left,3,33,33,,Medgemma15285130,,x,"38.580912702216594, 186.33380987993942, -94.74626878470428","2.892399970880235, 5.488430732308424, 7.121290751825205",left,Medgemma15285130,7.0,7.0,7.0,"Stone detected: Yes, ",,no,"Stone detected: Yes ? Location: none ? Size: 3, 5, 7 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): no",test,True,7.0,left,False,"(38.580912702216594, 186.33380987993942, -94.74626878470428)",3.0
+Medgemma15285130,True,left kidney,10,False,"Stone detected: Yes
+Stone location: Left kidney
+SizeY (mm): 10
+Hydronephrosis: no
+",left,4,14,14,,Medgemma15285130,,,"-53.02098780253838, 184.2615888334554, -89.42642457457795","2.5920090969495506, 3.1592035379586743, 4.963122697138294",right,Medgemma15285130,5.0,5.0,5.0,"Stone detected: Yes, ",,no,"Stone detected: Yes ? Location: none ? Size: 3, 3, 5 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): no",test,True,5.0,right,False,"(-53.02098780253838, 184.2615888334554, -89.42642457457795)",5.0
+Medgemma15285130,True,left kidney,10,False,"Stone detected: Yes
+Stone location: Left kidney
+SizeY (mm): 10
+Hydronephrosis: no
+",left,5,11,11,,Medgemma15285130,,,"-63.81742286249831, 185.07805815869636, -97.94394383692479","4.838911927644827, 6.289031606624386, 6.984411027870015",right,Medgemma15285130,7.0,7.0,7.0,"Stone detected: Yes, ",,no,"Stone detected: Yes ? Location: none ? Size: 5, 6, 7 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): no",test,True,7.0,right,False,"(-63.81742286249831, 185.07805815869636, -97.94394383692479)",3.0
+Medgemma15285130,True,left kidney,7,False,"Stone detected: Yes
+Stone location: Left Kidney
+SizeY (mm): 7
+Hydronephrosis: no
+",left,6,22,22,,Medgemma15285130,,,"-55.45915328459979, 165.4893070278612, -126.4893369053948","4.1350898374379, 5.253592592231608, 7.268172862402524",right,Medgemma15285130,7.0,7.0,7.0,"Stone detected: Yes, ",,no,"Stone detected: Yes ? Location: none ? Size: 4, 5, 7 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): no",test,True,7.0,right,False,"(-55.45915328459979, 165.4893070278612, -126.4893369053948)",0.0
+Medgemma9936330,True,right kidney,10,False,"Stone detected: Yes
+Stone location: Right Kidney
+SizeY (mm): 10
+Hydronephrosis: no
+",right,1,6,6,,Medgemma9936330,,,"-30.088402353622577, -174.84621485362257, 1084.6550126368998","3.550061940669338, 6.763376781207012, 30.090397636988435",right,Medgemma9936330,30.0,30.0,30.0,"Stone detected: Yes, ",,unknown,"Stone detected: Yes ? Location: none ? Size: 4, 7, 30 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): unknown",test,True,30.0,right,,"(-30.088402353622577, -174.84621485362257, 1084.6550126368998)",-20.0
+Medgemma14399532,False,,0,False,"Stone detected: No
+Stone location: none
+SizeY (mm): 0
+Hydronephrosis: no
+",,0,32,32,,Medgemma14399532,,,"690, 512, 136",,left,Medgemma14399532,,,,No,,,Stone detected: no,test,False,,left,,"(690.0, 512.0, 136.0)",
+Medgemma13866634,True,left kidney,7,False,"Stone detected: Yes
+Stone location: Left Kidney
+SizeY (mm): 7
+Hydronephrosis: no
+",left,0,29,29,,Medgemma13866634,,x,"-62.22680165816327, -74.59239477040816, 897.6918123206314","1.5231385634284635, 2.8062925797587415, 5.998667111659597",right,Medgemma13866634,6.0,6.0,6.0,"Stone detected: Yes, ",,no,"Stone detected: Yes ? Location: none ? Size: 2, 3, 6 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): no",test,True,6.0,right,False,"(-62.22680165816327, -74.59239477040816, 897.6918123206314)",1.0
+Medgemma12902139,True,left kidney,8,False,"Stone detected: Yes
+Stone location: Left Kidney
+SizeY (mm): 8
+Hydronephrosis: no
+",left,0,10,10,,Medgemma12902139,,,"157, 223, 300",,left,Medgemma12902139,,,,No,,,Stone detected: no,test,False,,left,,"(157.0, 223.0, 300.0)",
+Medgemma15285130,True,left kidney,10,False,"Stone detected: Yes
+Stone location: Left kidney
+SizeY (mm): 10
+Hydronephrosis: no
+",left,7,7,7,,Medgemma15285130,,,"-48.28556152697533, 184.19234683917415, -87.52579424458165","2.907467829354046, 3.3045420287480516, 4.521750949472178",right,Medgemma15285130,5.0,5.0,5.0,"Stone detected: Yes, ",,no,"Stone detected: Yes ? Location: none ? Size: 3, 3, 5 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): no",test,True,5.0,right,False,"(-48.28556152697533, 184.19234683917415, -87.52579424458165)",5.0
+Medgemma12902139,True,left kidney,7,False,"Stone detected: Yes
+Stone location: Left Kidney
+SizeY (mm): 7
+Hydronephrosis: no
+",left,1,2,2,,Medgemma12902139,,x,"33.77385897525028, -108.04902582730813, 1225.5411568409345","4.9460787713405985, 12.610201309481596, 24.80336690378973",left,Medgemma12902139,25.0,25.0,25.0,"Stone detected: Yes, ",anterior to the kidney,no,"Stone detected: Yes ? Location: anterior to the kidney ? Size: 5, 13, 25 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): no",test,True,25.0,left,False,"(33.77385897525028, -108.04902582730813, 1225.5411568409345)",-18.0
+Medgemma9033407,True,left kidney,7,False,"Stone detected: Yes
+Stone location: Left Kidney
+SizeY (mm): 7
+Hydronephrosis: no
+",left,1,13,13,,Medgemma9033407,,,"53.904296875, 107.83721923828125, 767.71875","1.5598648878380015, 2.3936058277282326, 5.069030186137449",left,Medgemma9033407,5.0,5.0,5.0,"Stone detected: Yes, ",,unknown,"Stone detected: Yes ? Location: none ? Size: 2, 2, 5 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): unknown",test,True,5.0,left,,"(53.904296875, 107.83721923828125, 767.71875)",2.0
+Medgemma8058798,True,left kidney,7,False,"Stone detected: Yes
+Stone location: Left kidney
+SizeY (mm): 7
+Hydronephrosis: no
+",left,0,8,8,,Medgemma8058798,,,"58, 222, 737",,left,Medgemma8058798,,,,No,,,Stone detected: no,test,False,,left,,"(58.0, 222.0, 737.0)",
+Medgemma6170860,True,left kidney,7,False,"Stone detected: Yes
+Stone location: Left kidney
+SizeY (mm): 7
+Hydronephrosis: no
+",left,0,1,1,,Medgemma6170860,,,"80.7378267647417, -81.48681026043668, -148.16414021054376","4.688963673086306, 14.161316760226503, 49.878902166580616",left,Medgemma6170860,50.0,50.0,50.0,"Stone detected: Yes, ",,unknown,"Stone detected: Yes ? Location: none ? Size: 5, 14, 50 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): unknown",test,True,50.0,left,,"(80.7378267647417, -81.48681026043668, -148.16414021054376)",-43.0
+Medgemma9936330,True,left kidney,10,False,"Stone detected: Yes
+Stone location: Left Kidney
+SizeY (mm): 10
+Hydronephrosis: no
+",left,2,26,26,,Medgemma9936330,,,"319, 185, 122",,left,Medgemma9936330,,,,No,,,Stone detected: no,test,False,,left,,"(319.0, 185.0, 122.0)",
+Medgemma4172798,True,left kidney,7,False,"Stone detected: Yes
+Stone location: Left kidney
+SizeY (mm): 7
+Hydronephrosis: no
+",left,0,27,27,,Medgemma4172798,,,"323, 21, 373",,left,Medgemma4172798,,,,No,,,Stone detected: no,test,False,,left,,"(323.0, 21.0, 373.0)",
+Medgemma13866634,True,left kidney,7,False,"Stone detected: Yes
+Stone location: Left Kidney
+SizeY (mm): 7
+Hydronephrosis: no
+",left,1,28,28,,Medgemma13866634,,,"346, 163, 299",,left,Medgemma13866634,,,,No,,,Stone detected: no,test,False,,left,,"(346.0, 163.0, 299.0)",
+Medgemma5583829,True,left kidney,7,False,"Stone detected: Yes
+Stone location: Left kidney
+SizeY (mm): 7
+Hydronephrosis: no
+",left,0,21,21,,Medgemma5583829,,,"325, 29, 414",,left,Medgemma5583829,,,,No,,,Stone detected: no,test,False,,left,,"(325.0, 29.0, 414.0)",
+Medgemma6170860,True,right kidney,10,False,"Stone detected: Yes
+Stone location: Right Kidney
+SizeY (mm): 10
+Hydronephrosis: no
+",right,1,31,31,,Medgemma6170860,,,"-12.957311601781136, -67.79521411390446, -145.45542793843282","2.8021502278987325, 10.9747234539719, 38.280344654177945",right,Medgemma6170860,38.0,38.0,38.0,"Stone detected: Yes, ",,unknown,"Stone detected: Yes ? Location: none ? Size: 3, 11, 38 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): unknown",test,True,38.0,right,,"(-12.957311601781136, -67.79521411390446, -145.45542793843282)",-28.0
+Medgemma15285130,True,left kidney,8,False,"Stone detected: Yes
+Stone location: Left Kidney
+SizeY (mm): 8
+Hydronephrosis: no
+",left,8,4,4,,Medgemma15285130,,x,"-58.92227177102776, 177.42667824599673, -116.59410544002758","2.048128599567967, 2.4290612791617225, 6.3850324287970635",right,Medgemma15285130,6.0,6.0,6.0,"Stone detected: Yes, ",,no,"Stone detected: Yes ? Location: none ? Size: 2, 2, 6 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): no",test,True,6.0,right,False,"(-58.92227177102776, 177.42667824599673, -116.59410544002758)",2.0
+Medgemma4850043,True,right kidney,10,False,"Stone detected: Yes
+Stone location: Right Kidney
+SizeY (mm): 10
+Hydronephrosis: no
+",right,0,12,12,,Medgemma4850043,,,"334, 163, 50",,left,Medgemma4850043,,,,No,,,Stone detected: no,test,False,,left,,"(334.0, 163.0, 50.0)",
+Medgemma15285130,True,right kidney,10,False,"Stone detected: Yes
+Stone location: Right Kidney
+SizeY (mm): 10
+Hydronephrosis: no
+",right,9,18,18,,Medgemma15285130,,,"-55.611927206971146, 163.47721647549616, -104.79998779296875","2.570648854891532, 3.512290566939132, 3.9321518938776547",right,Medgemma15285130,4.0,4.0,4.0,"Stone detected: Yes, ",,no,"Stone detected: Yes ? Location: none ? Size: 3, 4, 4 ? Associated Conditions (hydroureteronephrosis or hydronephrosis): no",test,True,4.0,right,False,"(-55.611927206971146, 163.47721647549616, -104.79998779296875)",6.0
+Medgemma14108940,True,left kidney,7,False,"Stone detected: Yes
+Stone location: Left kidney
+SizeY (mm): 7
+Hydronephrosis: no
+",left,1,25,25,,Medgemma14108940,,,"244, 140, 255",,left,Medgemma14108940,,,,No,,,Stone detected: no,test,False,,left,,"(244.0, 140.0, 255.0)",
